@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry ❤️</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        margin:0;
+        text-align:center;
+    }
+
+    .box{
+        background:white;
+        padding:30px;
+        border-radius:20px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.2);
+        max-width:500px;
+    }
+
+    h1{
+        color:#ff4d6d;
+    }
+
+    button{
+        padding:12px 25px;
+        margin:10px;
+        border:none;
+        border-radius:30px;
+        font-size:18px;
+        cursor:pointer;
+        background:#ff4d6d;
+        color:white;
+        transition:0.3s;
+    }
+
+    button:hover{
+        transform:scale(1.1);
+    }
+
+    #message{
+        display:none;
+        margin-top:20px;
+    }
+
+    .heart{
+        font-size:100px;
+        animation:beat 1s infinite;
+    }
+
+    @keyframes beat{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+        100%{transform:scale(1);}
+    }
+
+    .cartoon{
+        font-size:80px;
+        margin-top:15px;
+        animation:float 2s ease-in-out infinite;
+    }
+
+    @keyframes float{
+        0%,100%{transform:translateY(0);}
+        50%{transform:translateY(-10px);}
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <div id="question">
+        <h1>Will You Forgive Me? ❤️</h1>
+        <button onclick="forgive()">Yes</button>
+        <button onclick="forgive()">Yes 💖</button>
+    </div>
+
+    <div id="message">
+        <h2>Wow! Thank you for forgiving me ❤️</h2>
+        <p>
+            I never meant anything like that.<br>
+            I hope I never lose you.<br>
+            You mean so much to me. 💕
+        </p>
+
+        <div class="heart">❤️</div>
+        <div class="cartoon">🥺👉👈</div>
+    </div>
+</div>
+
+<script>
+function forgive() {
+    document.getElementById("question").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
